@@ -54,8 +54,8 @@ public class ServletOpinion extends HttpServlet {
             
             // Mostrar el saludo personalizado con los datos recibidos
             out.println("<h1>¡Hola, " + nombre + " " + apellido + "!</h1>");
-            out.println("<p>Tus datos fueron recibidos exitosamente por el ServletOpinion.</p>");
-            out.println("<p>Este es un ejemplo clásico de interacción cliente-servidor en Java Web.</p>");
+            out.println("<p>recibidos exitosamente por el ServletOpinion.</p>");
+            out.println("<p> clásico de interacción cliente-servidor en Java Web.</p>");
             
             out.println("</div>");
             out.println("</body>");
